@@ -6,7 +6,7 @@ import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 const excuse =
-  "I read all three paragraphs twice and drafted a beautiful reply in my head — then my thumb, which clocked out emotionally after paragraph one, filed the whole thing under 'k'.";
+  "I read all three paragraphs twice and drafted a beautiful reply in my head — then my thumb went on strike after paragraph one and settled the whole thing with a single 'k'.";
 
 const out = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 mkdirSync(out, { recursive: true });
